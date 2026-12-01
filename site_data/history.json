@@ -1,16 +1,5 @@
 [
   {
-    "checked_at": "2026-10-12T00:14:46.223687+00:00",
-    "changed": false,
-    "current_digest": "b652ee5df3e83207ee634c3c7a6c7155ed453b275c80f89f721e48b07f67d2ec",
-    "previous_digest": "b652ee5df3e83207ee634c3c7a6c7155ed453b275c80f89f721e48b07f67d2ec",
-    "page_count": 5,
-    "page_changes": [],
-    "diagnostics": [
-      "Monitoring configured pages only (5 URLs)."
-    ]
-  },
-  {
     "checked_at": "2026-10-12T12:10:33.205436+00:00",
     "changed": false,
     "current_digest": "b652ee5df3e83207ee634c3c7a6c7155ed453b275c80f89f721e48b07f67d2ec",
@@ -1438,6 +1427,39 @@
     "previous_digest": "36b8bc317f0964d065ac8becb1c8af6829e09052130e79b0ea2d3294d8dc8348",
     "page_count": 5,
     "page_changes": [],
+    "diagnostics": [
+      "Monitoring configured pages only (5 URLs)."
+    ]
+  },
+  {
+    "checked_at": "2026-12-01T00:09:44.884183+00:00",
+    "changed": true,
+    "current_digest": "b9517d53a885a9f103440d4be172ba60a487b38f066f5f7ee6afa9fe1b06058e",
+    "previous_digest": "36b8bc317f0964d065ac8becb1c8af6829e09052130e79b0ea2d3294d8dc8348",
+    "page_count": 5,
+    "page_changes": [
+      {
+        "url": "https://www.cdsdeterminationscommittees.org",
+        "change_type": "updated",
+        "added_links": [
+          "Addition of hyperlink \"Beazer Homes USA, Inc.\"."
+        ]
+      },
+      {
+        "url": "https://www.cdsdeterminationscommittees.org/about-dc-committees",
+        "change_type": "updated",
+        "added_links": [
+          "Addition of hyperlink \"Beazer Homes USA, Inc.\"."
+        ]
+      },
+      {
+        "url": "https://www.cdsdeterminationscommittees.org/governance-committee",
+        "change_type": "updated",
+        "added_links": [
+          "Addition of hyperlink \"Beazer Homes USA, Inc.\"."
+        ]
+      }
+    ],
     "diagnostics": [
       "Monitoring configured pages only (5 URLs)."
     ]
