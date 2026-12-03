@@ -1,16 +1,5 @@
 [
   {
-    "checked_at": "2026-10-14T00:11:20.686147+00:00",
-    "changed": false,
-    "current_digest": "b652ee5df3e83207ee634c3c7a6c7155ed453b275c80f89f721e48b07f67d2ec",
-    "previous_digest": "b652ee5df3e83207ee634c3c7a6c7155ed453b275c80f89f721e48b07f67d2ec",
-    "page_count": 5,
-    "page_changes": [],
-    "diagnostics": [
-      "Monitoring configured pages only (5 URLs)."
-    ]
-  },
-  {
     "checked_at": "2026-10-14T12:07:05.117569+00:00",
     "changed": true,
     "current_digest": "ad404c0a31c4864e901290e69ef456d1ced7bcf9ac4ca17c2b63017c2eba9729",
@@ -1460,6 +1449,33 @@
     "previous_digest": "b9517d53a885a9f103440d4be172ba60a487b38f066f5f7ee6afa9fe1b06058e",
     "page_count": 5,
     "page_changes": [],
+    "diagnostics": [
+      "Monitoring configured pages only (5 URLs)."
+    ]
+  },
+  {
+    "checked_at": "2026-12-03T00:11:20.965546+00:00",
+    "changed": true,
+    "current_digest": "36b8bc317f0964d065ac8becb1c8af6829e09052130e79b0ea2d3294d8dc8348",
+    "previous_digest": "b9517d53a885a9f103440d4be172ba60a487b38f066f5f7ee6afa9fe1b06058e",
+    "page_count": 5,
+    "page_changes": [
+      {
+        "url": "https://www.cdsdeterminationscommittees.org",
+        "change_type": "updated",
+        "added_links": []
+      },
+      {
+        "url": "https://www.cdsdeterminationscommittees.org/about-dc-committees",
+        "change_type": "updated",
+        "added_links": []
+      },
+      {
+        "url": "https://www.cdsdeterminationscommittees.org/governance-committee",
+        "change_type": "updated",
+        "added_links": []
+      }
+    ],
     "diagnostics": [
       "Monitoring configured pages only (5 URLs)."
     ]
