@@ -1,32 +1,5 @@
 [
   {
-    "checked_at": "2026-10-16T00:10:47.548382+00:00",
-    "changed": true,
-    "current_digest": "fa7f8f5dbcb7ffc87fc6025f64262d345cb47bce2a109c7ed68dfbfb8a60a70e",
-    "previous_digest": "83d0bda2fd442ae2cd7988beca0afeb03c0770b2552e6b44e69600ef17f1b415",
-    "page_count": 5,
-    "page_changes": [
-      {
-        "url": "https://www.cdsdeterminationscommittees.org",
-        "change_type": "updated",
-        "added_links": []
-      },
-      {
-        "url": "https://www.cdsdeterminationscommittees.org/about-dc-committees",
-        "change_type": "updated",
-        "added_links": []
-      },
-      {
-        "url": "https://www.cdsdeterminationscommittees.org/governance-committee",
-        "change_type": "updated",
-        "added_links": []
-      }
-    ],
-    "diagnostics": [
-      "Monitoring configured pages only (5 URLs)."
-    ]
-  },
-  {
     "checked_at": "2026-10-16T12:07:04.069010+00:00",
     "changed": true,
     "current_digest": "68bc514991900a1acfbdbe2324602f83b7e65d88f9b01e821811c5177ab13c45",
@@ -1433,6 +1406,17 @@
   },
   {
     "checked_at": "2026-12-04T12:04:26.434753+00:00",
+    "changed": false,
+    "current_digest": "36b8bc317f0964d065ac8becb1c8af6829e09052130e79b0ea2d3294d8dc8348",
+    "previous_digest": "36b8bc317f0964d065ac8becb1c8af6829e09052130e79b0ea2d3294d8dc8348",
+    "page_count": 5,
+    "page_changes": [],
+    "diagnostics": [
+      "Monitoring configured pages only (5 URLs)."
+    ]
+  },
+  {
+    "checked_at": "2026-12-05T00:08:00.520704+00:00",
     "changed": false,
     "current_digest": "36b8bc317f0964d065ac8becb1c8af6829e09052130e79b0ea2d3294d8dc8348",
     "previous_digest": "36b8bc317f0964d065ac8becb1c8af6829e09052130e79b0ea2d3294d8dc8348",
