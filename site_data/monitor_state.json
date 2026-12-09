@@ -1,11 +1,11 @@
 {
-  "digest": "d27e695cc41dab70928d751b875307a718bba28f9b87cc8df2efafe2ca0eff88",
+  "digest": "36b8bc317f0964d065ac8becb1c8af6829e09052130e79b0ea2d3294d8dc8348",
   "page_digests": {
-    "https://www.cdsdeterminationscommittees.org": "97ba7d3f87898cbdb9302ec75c902eb7c70e0f95147a8feef43eda668b7b1fc5",
-    "https://www.cdsdeterminationscommittees.org/about-dc-committees": "eece63f655c4e970ff381cf81d8ea9d40caa2bf95ccf7350881dc7937a7d1a2a",
+    "https://www.cdsdeterminationscommittees.org": "503bde66eb9abc9bec8d87a62289f08dc8a3f544702f12d896bf7c4a41e42e06",
+    "https://www.cdsdeterminationscommittees.org/about-dc-committees": "8d8aa5b0c697e14bf28aa7ed02b38f0bc6683b6eca0f7ba7a5d735331c818aa0",
     "https://www.cdsdeterminationscommittees.org/credit-default-swaps-management": "97074a0c840d5e6badf2a8bd057acde6e77bf4921550f913c30502cabe12274c",
     "https://www.cdsdeterminationscommittees.org/dc-rules": "efec02804cc6318cf70c2f5b2c776e97586ce9c6580c6dffb2ad8c4800ca8489",
-    "https://www.cdsdeterminationscommittees.org/governance-committee": "e8ca445ab2c631b08970150cecb2d1219f5a113de25829d2e18523d72c382221"
+    "https://www.cdsdeterminationscommittees.org/governance-committee": "670cb7e41d12b8be5b126330b17ef77ead21d40e947b06444dc122c664d9f551"
   },
   "page_links": {
     "https://www.cdsdeterminationscommittees.org": {
@@ -25,7 +25,6 @@
       "https://www.cdsdeterminationscommittees.org/current-dc-members-effective-as-of-april-29-2026/": "DC Members from April 2026 to April 2027",
       "https://www.cdsdeterminationscommittees.org/dc-rules/": "DC Rules",
       "https://www.cdsdeterminationscommittees.org/lcds-management/": "LCDS Management",
-      "https://www.cdsdeterminationscommittees.org/cds/beazer-homes-usa-inc/": "Beazer Homes USA, Inc.",
       "https://wordpress.org/plugins/gdpr-cookie-compliance/": "Powered by GDPR Cookie Compliance (opens in a new tab)"
     },
     "https://www.cdsdeterminationscommittees.org/about-dc-committees": {
@@ -74,7 +73,6 @@
       "https://www.cdsdeterminationscommittees.org/about-dc-committees/cd-physical-settlement-matrix/": "CD Physical Settlement Matrix",
       "https://www.cdsdeterminationscommittees.org/dc-rules/": "DC Rules",
       "https://www.cdsdeterminationscommittees.org/lcds-management/": "LCDS Management",
-      "https://www.cdsdeterminationscommittees.org/cds/beazer-homes-usa-inc/": "Beazer Homes USA, Inc.",
       "https://wordpress.org/plugins/gdpr-cookie-compliance/": "Powered by GDPR Cookie Compliance (opens in a new tab)"
     },
     "https://www.cdsdeterminationscommittees.org/credit-default-swaps-management": {
@@ -222,7 +220,6 @@
       "https://www.cdsdeterminationscommittees.org/about-dc-committees/cd-physical-settlement-matrix/": "CD Physical Settlement Matrix",
       "https://www.cdsdeterminationscommittees.org/current-dc-members-effective-as-of-april-29-2026/": "DC Members from April 2026 to April 2027",
       "https://www.cdsdeterminationscommittees.org/lcds-management/": "LCDS Management",
-      "https://www.cdsdeterminationscommittees.org/cds/beazer-homes-usa-inc/": "Beazer Homes USA, Inc.",
       "https://wordpress.org/plugins/gdpr-cookie-compliance/": "Powered by GDPR Cookie Compliance (opens in a new tab)"
     }
   },
@@ -235,5 +232,5 @@
   ],
   "pending_added": {},
   "pending_removed": {},
-  "updated_at": "2026-12-08T12:03:57.235130+00:00"
+  "updated_at": "2026-12-09T00:07:51.705138+00:00"
 }
