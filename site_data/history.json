@@ -1,16 +1,5 @@
 [
   {
-    "checked_at": "2026-10-25T12:05:48.883593+00:00",
-    "changed": false,
-    "current_digest": "5b857328b993f9804072abe11661fcf65d9263006a34b95a1023f8c5bb8d1e32",
-    "previous_digest": "5b857328b993f9804072abe11661fcf65d9263006a34b95a1023f8c5bb8d1e32",
-    "page_count": 5,
-    "page_changes": [],
-    "diagnostics": [
-      "Monitoring configured pages only (5 URLs)."
-    ]
-  },
-  {
     "checked_at": "2026-10-26T00:12:04.303066+00:00",
     "changed": true,
     "current_digest": "87d887a67a704d416b08d60820e936920cae7272155b4f8ef661bfbc8381d71c",
@@ -1385,6 +1374,17 @@
   },
   {
     "checked_at": "2026-12-14T00:09:06.659743+00:00",
+    "changed": false,
+    "current_digest": "17b58efc8ff2e2222c29049ee6c6d71bc9e26bb345d2f112e604f9475c046a7c",
+    "previous_digest": "17b58efc8ff2e2222c29049ee6c6d71bc9e26bb345d2f112e604f9475c046a7c",
+    "page_count": 5,
+    "page_changes": [],
+    "diagnostics": [
+      "Monitoring configured pages only (5 URLs)."
+    ]
+  },
+  {
+    "checked_at": "2026-12-14T12:06:01.041039+00:00",
     "changed": false,
     "current_digest": "17b58efc8ff2e2222c29049ee6c6d71bc9e26bb345d2f112e604f9475c046a7c",
     "previous_digest": "17b58efc8ff2e2222c29049ee6c6d71bc9e26bb345d2f112e604f9475c046a7c",
