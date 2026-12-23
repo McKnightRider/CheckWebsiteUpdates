@@ -1,11 +1,11 @@
 {
-  "digest": "7b51b9e6844473de291451c891cee4482f915900d9e875cf710e870c3c259081",
+  "digest": "645bb24b55c4dc76d120529fec48d8e725e45860c8008bef42cffdfc18b3aaae",
   "page_digests": {
-    "https://www.cdsdeterminationscommittees.org": "06e49823754031c755169fa9da4f34cdb3a996712cb7ad3ae86685c58fbbce5c",
-    "https://www.cdsdeterminationscommittees.org/about-dc-committees": "c40fa60ea056d2f02e7af3161fc6c0cb6a065c540a7ac22ab6ebba83bdfc84a7",
+    "https://www.cdsdeterminationscommittees.org": "add68c147d01b507c1c3cf02da300faa0ac44e668280efde8a63f46f9064b47b",
+    "https://www.cdsdeterminationscommittees.org/about-dc-committees": "b760387a2611e3849d65ec7f2414d2840275a6206cc6c54af202cdc78f5f61e8",
     "https://www.cdsdeterminationscommittees.org/credit-default-swaps-management": "97074a0c840d5e6badf2a8bd057acde6e77bf4921550f913c30502cabe12274c",
     "https://www.cdsdeterminationscommittees.org/dc-rules": "efec02804cc6318cf70c2f5b2c776e97586ce9c6580c6dffb2ad8c4800ca8489",
-    "https://www.cdsdeterminationscommittees.org/governance-committee": "c8901cecf694ea8b0cd09e7e686314508df199d7195001d771491300201c5eb0"
+    "https://www.cdsdeterminationscommittees.org/governance-committee": "cd8893679d84a5a911dbe49f39bbd8eedfe358e572c4ce8dde7a2b22f71c2c1f"
   },
   "page_links": {
     "https://www.cdsdeterminationscommittees.org": {
@@ -235,5 +235,5 @@
   ],
   "pending_added": {},
   "pending_removed": {},
-  "updated_at": "2026-12-22T12:04:08.648329+00:00"
+  "updated_at": "2026-12-23T00:07:00.119790+00:00"
 }
