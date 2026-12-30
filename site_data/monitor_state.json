@@ -1,11 +1,11 @@
 {
-  "digest": "36b8bc317f0964d065ac8becb1c8af6829e09052130e79b0ea2d3294d8dc8348",
+  "digest": "0c1d9cf24b0fced675921a438ede6f20dece24196d56046c4800334b22d28c7e",
   "page_digests": {
-    "https://www.cdsdeterminationscommittees.org": "503bde66eb9abc9bec8d87a62289f08dc8a3f544702f12d896bf7c4a41e42e06",
-    "https://www.cdsdeterminationscommittees.org/about-dc-committees": "8d8aa5b0c697e14bf28aa7ed02b38f0bc6683b6eca0f7ba7a5d735331c818aa0",
+    "https://www.cdsdeterminationscommittees.org": "17f573132c5b5c9de3540526030c4eab20f3977b2b87fd828102cc55dd764d90",
+    "https://www.cdsdeterminationscommittees.org/about-dc-committees": "227a7505952719a0cb0fc61b57a83e620551f932f67862115ff0649baa5cd13c",
     "https://www.cdsdeterminationscommittees.org/credit-default-swaps-management": "97074a0c840d5e6badf2a8bd057acde6e77bf4921550f913c30502cabe12274c",
     "https://www.cdsdeterminationscommittees.org/dc-rules": "efec02804cc6318cf70c2f5b2c776e97586ce9c6580c6dffb2ad8c4800ca8489",
-    "https://www.cdsdeterminationscommittees.org/governance-committee": "670cb7e41d12b8be5b126330b17ef77ead21d40e947b06444dc122c664d9f551"
+    "https://www.cdsdeterminationscommittees.org/governance-committee": "a59a2bdd717f6064716dcef1bb63bea4d352727f2637a647f2aac1f7306bcc6a"
   },
   "page_links": {
     "https://www.cdsdeterminationscommittees.org": {
@@ -25,6 +25,7 @@
       "https://www.cdsdeterminationscommittees.org/current-dc-members-effective-as-of-april-29-2026/": "DC Members from April 2026 to April 2027",
       "https://www.cdsdeterminationscommittees.org/dc-rules/": "DC Rules",
       "https://www.cdsdeterminationscommittees.org/lcds-management/": "LCDS Management",
+      "https://www.cdsdeterminationscommittees.org/cds/csc-holdings-llc/": "CSC Holdings, LLC",
       "https://wordpress.org/plugins/gdpr-cookie-compliance/": "Powered by GDPR Cookie Compliance (opens in a new tab)"
     },
     "https://www.cdsdeterminationscommittees.org/about-dc-committees": {
@@ -73,6 +74,7 @@
       "https://www.cdsdeterminationscommittees.org/about-dc-committees/cd-physical-settlement-matrix/": "CD Physical Settlement Matrix",
       "https://www.cdsdeterminationscommittees.org/dc-rules/": "DC Rules",
       "https://www.cdsdeterminationscommittees.org/lcds-management/": "LCDS Management",
+      "https://www.cdsdeterminationscommittees.org/cds/csc-holdings-llc/": "CSC Holdings, LLC",
       "https://wordpress.org/plugins/gdpr-cookie-compliance/": "Powered by GDPR Cookie Compliance (opens in a new tab)"
     },
     "https://www.cdsdeterminationscommittees.org/credit-default-swaps-management": {
@@ -220,6 +222,7 @@
       "https://www.cdsdeterminationscommittees.org/about-dc-committees/cd-physical-settlement-matrix/": "CD Physical Settlement Matrix",
       "https://www.cdsdeterminationscommittees.org/current-dc-members-effective-as-of-april-29-2026/": "DC Members from April 2026 to April 2027",
       "https://www.cdsdeterminationscommittees.org/lcds-management/": "LCDS Management",
+      "https://www.cdsdeterminationscommittees.org/cds/csc-holdings-llc/": "CSC Holdings, LLC",
       "https://wordpress.org/plugins/gdpr-cookie-compliance/": "Powered by GDPR Cookie Compliance (opens in a new tab)"
     }
   },
@@ -232,5 +235,5 @@
   ],
   "pending_added": {},
   "pending_removed": {},
-  "updated_at": "2026-12-30T00:07:06.922835+00:00"
+  "updated_at": "2026-12-30T12:04:12.841627+00:00"
 }
