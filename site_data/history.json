@@ -1,16 +1,5 @@
 [
   {
-    "checked_at": "2026-11-12T00:08:26.415068+00:00",
-    "changed": false,
-    "current_digest": "732769b7e7e3dca3b28991b0e0b459a94351d8d1964e020563b516406cc56df9",
-    "previous_digest": "732769b7e7e3dca3b28991b0e0b459a94351d8d1964e020563b516406cc56df9",
-    "page_count": 5,
-    "page_changes": [],
-    "diagnostics": [
-      "Monitoring configured pages only (5 URLs)."
-    ]
-  },
-  {
     "checked_at": "2026-11-12T12:04:40.958102+00:00",
     "changed": true,
     "current_digest": "36b8bc317f0964d065ac8becb1c8af6829e09052130e79b0ea2d3294d8dc8348",
@@ -1400,6 +1389,43 @@
     "previous_digest": "0c1d9cf24b0fced675921a438ede6f20dece24196d56046c4800334b22d28c7e",
     "page_count": 5,
     "page_changes": [],
+    "diagnostics": [
+      "Monitoring configured pages only (5 URLs)."
+    ]
+  },
+  {
+    "checked_at": "2027-01-01T00:08:07.362267+00:00",
+    "changed": true,
+    "current_digest": "5182e2b512a07f33736fee184754c616c819254c491b5a8d99eb0a630c981a99",
+    "previous_digest": "0c1d9cf24b0fced675921a438ede6f20dece24196d56046c4800334b22d28c7e",
+    "page_count": 5,
+    "page_changes": [
+      {
+        "url": "https://www.cdsdeterminationscommittees.org",
+        "change_type": "updated",
+        "added_links": []
+      },
+      {
+        "url": "https://www.cdsdeterminationscommittees.org/about-dc-committees",
+        "change_type": "updated",
+        "added_links": []
+      },
+      {
+        "url": "https://www.cdsdeterminationscommittees.org/credit-default-swaps-management",
+        "change_type": "updated",
+        "added_links": []
+      },
+      {
+        "url": "https://www.cdsdeterminationscommittees.org/dc-rules",
+        "change_type": "updated",
+        "added_links": []
+      },
+      {
+        "url": "https://www.cdsdeterminationscommittees.org/governance-committee",
+        "change_type": "updated",
+        "added_links": []
+      }
+    ],
     "diagnostics": [
       "Monitoring configured pages only (5 URLs)."
     ]
