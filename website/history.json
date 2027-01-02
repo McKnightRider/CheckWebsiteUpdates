@@ -1,38 +1,5 @@
 [
   {
-    "checked_at": "2026-11-13T12:04:15.267081+00:00",
-    "changed": true,
-    "current_digest": "4c5fde329e87281cddbeaf379b730de6bb412111086bceedba57f5ae048c2191",
-    "previous_digest": "36b8bc317f0964d065ac8becb1c8af6829e09052130e79b0ea2d3294d8dc8348",
-    "page_count": 5,
-    "page_changes": [
-      {
-        "url": "https://www.cdsdeterminationscommittees.org",
-        "change_type": "updated",
-        "added_links": [
-          "Addition of hyperlink \"Navient Corporation\"."
-        ]
-      },
-      {
-        "url": "https://www.cdsdeterminationscommittees.org/about-dc-committees",
-        "change_type": "updated",
-        "added_links": [
-          "Addition of hyperlink \"Navient Corporation\"."
-        ]
-      },
-      {
-        "url": "https://www.cdsdeterminationscommittees.org/governance-committee",
-        "change_type": "updated",
-        "added_links": [
-          "Addition of hyperlink \"Navient Corporation\"."
-        ]
-      }
-    ],
-    "diagnostics": [
-      "Monitoring configured pages only (5 URLs)."
-    ]
-  },
-  {
     "checked_at": "2026-11-14T00:07:46.196193+00:00",
     "changed": true,
     "current_digest": "18846d92fc7717c4ed72969ac13a91b57b110be30c88116a320f5c2077677d8d",
@@ -1395,6 +1362,17 @@
   },
   {
     "checked_at": "2027-01-02T00:06:35.055015+00:00",
+    "changed": false,
+    "current_digest": "5182e2b512a07f33736fee184754c616c819254c491b5a8d99eb0a630c981a99",
+    "previous_digest": "5182e2b512a07f33736fee184754c616c819254c491b5a8d99eb0a630c981a99",
+    "page_count": 5,
+    "page_changes": [],
+    "diagnostics": [
+      "Monitoring configured pages only (5 URLs)."
+    ]
+  },
+  {
+    "checked_at": "2027-01-02T12:03:23.197275+00:00",
     "changed": false,
     "current_digest": "5182e2b512a07f33736fee184754c616c819254c491b5a8d99eb0a630c981a99",
     "previous_digest": "5182e2b512a07f33736fee184754c616c819254c491b5a8d99eb0a630c981a99",
